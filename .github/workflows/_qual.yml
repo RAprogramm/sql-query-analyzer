@@ -25,7 +25,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: RAprogramm/cargo-quality@c83f062068529b81b838a8b798a71a59706606f7 # v0.6.0
+      - uses: RAprogramm/cargo-quality@769a169b31c76995b57a98c420cfd833cd774c87 # v0.8.0
         with:
           path: .
           fail_on_issues: 'true'
